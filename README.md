@@ -41,6 +41,17 @@ Autres commandes disponibles :
 make clean    # Supprime build/ et bin/
 make re       # Nettoyage + recompilation complète
 ```
+## Exécuter les tests :
+
+```sh
+make test_snake
+make test_game
+make test_food
+
+ou
+
+make tests
+```
 
 ## Exécution
 
