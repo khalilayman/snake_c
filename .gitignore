@@ -1,0 +1,19 @@
+# Artefacts de compilation
+bin/
+build/
+lib/
+
+# Objets et exécutables
+*.o
+*.obj
+*.exe
+*.out
+*.d
+
+# Éditeurs / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
