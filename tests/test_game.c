@@ -1,3 +1,5 @@
+#define SDL_MAIN_HANDLED
+
 #include <assert.h>
 #include <stdio.h>
 
@@ -20,7 +22,7 @@ void test_init_game(void)
     assert(game.snake.body[0].y >= 0);
     assert(game.snake.body[0].y < BOARD_HEIGHT);
 
-    printf("✅ test_init_game\n");
+    printf("OK test_init_game\n");
 }
 
 void test_update_game_speed(void)
@@ -34,7 +36,7 @@ void test_update_game_speed(void)
 
     assert(game.game_speed < MAX_SNAKE_MOVEMENT);
 
-    printf("✅ test_update_game_speed\n");
+    printf("OK test_update_game_speed\n");
 }
 
 void test_update_game_speed_min_limit(void)
@@ -48,7 +50,7 @@ void test_update_game_speed_min_limit(void)
 
     assert(game.game_speed == MIN_SNAKE_MOVEMENT);
 
-    printf("✅ test_update_game_speed_min_limit\n");
+    printf("OK test_update_game_speed_min_limit\n");
 }
 
 void test_pos_is_not_empty_snake(void)
@@ -63,7 +65,7 @@ void test_pos_is_not_empty_snake(void)
 
     assert(pos_is_not_empty(&game, p) == 1);
 
-    printf("✅ test_pos_is_not_empty_snake\n");
+    printf("OK test_pos_is_not_empty_snake\n");
 }
 
 void test_pos_is_not_empty_food(void)
@@ -77,7 +79,7 @@ void test_pos_is_not_empty_food(void)
 
     assert(pos_is_not_empty(&game, p) == 1);
 
-    printf("✅ test_pos_is_not_empty_food\n");
+    printf("OK test_pos_is_not_empty_food\n");
 }
 
 void test_pos_is_not_empty_empty_cell(void)
@@ -95,7 +97,7 @@ void test_pos_is_not_empty_empty_cell(void)
 
     assert(pos_is_not_empty(&game, p) == 0);
 
-    printf("✅ test_pos_is_not_empty_empty_cell\n");
+    printf("OK test_pos_is_not_empty_empty_cell\n");
 }
 
 int main(void)
@@ -111,7 +113,7 @@ int main(void)
     test_pos_is_not_empty_food();
     test_pos_is_not_empty_empty_cell();
 
-    printf("\n🎉 Tous les tests Game sont passes !\n");
+    printf("\nSuper Tous les tests Game sont passes !\n");
 
     return 0;
 }

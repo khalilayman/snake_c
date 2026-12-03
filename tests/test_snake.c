@@ -1,3 +1,5 @@
+#define SDL_MAIN_HANDLED
+
 #include <assert.h>
 #include <stdio.h>
 
@@ -18,7 +20,7 @@ void test_get_snake_head(void)
     assert(head->x == 10);
     assert(head->y == 20);
 
-    printf("✅ test_get_snake_head\n");
+    printf("OK test_get_snake_head\n");
 }
 
 void test_peak_next_pos_right(void)
@@ -34,7 +36,7 @@ void test_peak_next_pos_right(void)
     assert(next.x == 6);
     assert(next.y == 5);
 
-    printf("✅ test_peak_next_pos_right\n");
+    printf("OK test_peak_next_pos_right\n");
 }
 
 void test_peak_next_pos_left(void)
@@ -50,7 +52,7 @@ void test_peak_next_pos_left(void)
     assert(next.x == 4);
     assert(next.y == 5);
 
-    printf("✅ test_peak_next_pos_left\n");
+    printf("OK test_peak_next_pos_left\n");
 }
 
 void test_peak_next_pos_up(void)
@@ -66,7 +68,7 @@ void test_peak_next_pos_up(void)
     assert(next.x == 5);
     assert(next.y == 4);
 
-    printf("✅ test_peak_next_pos_up\n");
+    printf("OK test_peak_next_pos_up\n");
 }
 
 void test_peak_next_pos_down(void)
@@ -82,7 +84,7 @@ void test_peak_next_pos_down(void)
     assert(next.x == 5);
     assert(next.y == 6);
 
-    printf("✅ test_peak_next_pos_down\n");
+    printf("OK test_peak_next_pos_down\n");
 }
 
 void test_wrap_right(void)
@@ -98,7 +100,7 @@ void test_wrap_right(void)
     assert(next.x == 0);
     assert(next.y == 0);
 
-    printf("✅ test_wrap_right\n");
+    printf("OK test_wrap_right\n");
 }
 
 void test_wrap_left(void)
@@ -114,7 +116,7 @@ void test_wrap_left(void)
     assert(next.x == BOARD_WIDTH - 1);
     assert(next.y == 0);
 
-    printf("✅ test_wrap_left\n");
+    printf("OK test_wrap_left\n");
 }
 
 void test_wrap_up(void)
@@ -130,7 +132,7 @@ void test_wrap_up(void)
     assert(next.x == 0);
     assert(next.y == BOARD_HEIGHT - 1);
 
-    printf("✅ test_wrap_up\n");
+    printf("OK test_wrap_up\n");
 }
 
 void test_wrap_down(void)
@@ -146,7 +148,7 @@ void test_wrap_down(void)
     assert(next.x == 0);
     assert(next.y == 0);
 
-    printf("✅ test_wrap_down\n");
+    printf("OK test_wrap_down\n");
 }
 
 int main(void)
@@ -165,7 +167,7 @@ int main(void)
     test_wrap_up();
     test_wrap_down();
 
-    printf("\n🎉 Tous les tests Snake sont passes !\n");
+    printf("\nSuper Tous les tests Snake sont passes !\n");
 
     return 0;
 }

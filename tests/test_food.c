@@ -1,3 +1,5 @@
+#define SDL_MAIN_HANDLED
+
 #include <assert.h>
 #include <stdio.h>
 
@@ -19,7 +21,7 @@ void test_get_food_found(void)
 
     assert(f != NULL);
 
-    printf("✅ test_get_food_found\n");
+    printf("OK test_get_food_found\n");
 }
 
 void test_get_food_not_found(void)
@@ -34,7 +36,7 @@ void test_get_food_not_found(void)
 
     assert(f == NULL);
 
-    printf("✅ test_get_food_not_found\n");
+    printf("OK test_get_food_not_found\n");
 }
 
 void test_check_for_food(void)
@@ -53,7 +55,7 @@ void test_check_for_food(void)
 
     assert(f != NULL);
 
-    printf("✅ test_check_for_food\n");
+    printf("OK test_check_for_food\n");
 }
 
 void test_eat_food(void)
@@ -80,7 +82,7 @@ void test_eat_food(void)
     assert(game.snake.length == 2);
     assert(GAME.global_score == 10);
 
-    printf("✅ test_eat_food\n");
+    printf("OK test_eat_food\n");
 }
 
 int main(void)
@@ -92,7 +94,7 @@ int main(void)
     test_check_for_food();
     test_eat_food();
 
-    printf("\n🎉 Tous les tests Food sont passes !\n");
+    printf("\nSuper Tous les tests Food sont passes !\n");
 
     return 0;
 }
