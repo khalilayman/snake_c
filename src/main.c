@@ -16,6 +16,8 @@ int main(int argc, char **argv) {
 
   init_game(&GAME);
 
+  SDL_SetWindowTitle(window,"Snake - Score : 0");
+
   while (!GAME.quit) {
     SDL_Event event;
     while (SDL_PollEvent(&event)) {
@@ -41,6 +43,11 @@ int main(int argc, char **argv) {
     if (f) {
       eat_food(&GAME, f);
       update_game_speed(&GAME);
+      char title[64];
+
+      sprintf(title, "Snake - Score : %d", GAME.global_score);
+
+      SDL_SetWindowTitle(window, title); 
     }
     update_food(renderer, &GAME);
 
